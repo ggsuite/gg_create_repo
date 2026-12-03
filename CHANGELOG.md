@@ -5,6 +5,8 @@
 ### Changed
 
 - Upgrade the SDK and the DNA and run migrate_doc_structure.dart
+- Scaffold a TypeScript `test` script without lint: gg and CI lint on their own
+- Scaffold a TypeScript test script without lint
 
 ## 0.0.5 - 2026-10-31
 
