@@ -112,11 +112,12 @@ class TsScaffold extends Scaffold {
     return '${const JsonEncoder.withIndent('  ').convert(json)}\n';
   }
 
-  /// The npm scripts, named as gg's package.json check expects them.
+  /// The npm scripts, named as gg's package.json check expects them. `test`
+  /// does not lint: gg and CI run `lint` on their own.
   static final scripts = <String, String>{
     'build': 'vite build',
     buildPreScript: 'pnpm run $buildMustRunScript',
-    'test': 'vitest run --coverage && pnpm run lint',
+    'test': 'vitest run --coverage',
     'lint': 'tsc --noEmit && eslint',
     prepublishScriptNames.first: 'pnpm run $prepublishMustRunScript',
   };

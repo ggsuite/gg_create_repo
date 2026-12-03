@@ -140,6 +140,7 @@ void main() {
           contains(prepublishMustRunScript),
         );
         expect(scripts['test'], contains('vitest run --coverage'));
+        expect(scripts['test'], isNot(contains('lint')));
         expect(scripts, TsScaffold.scripts);
         expect(pkg['engines'], {'node': '>=22'});
         expect(read('package.json'), endsWith('}\n'));
