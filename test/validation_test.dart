@@ -75,7 +75,7 @@ void main() {
     group('org()', () {
       test('accepts GitHub owners', () {
         expect(v.org('ggsuite'), isNull);
-        expect(v.org('audanika-private'), isNull);
+        expect(v.org('acme-private'), isNull);
         expect(v.org('A1'), isNull);
       });
 
