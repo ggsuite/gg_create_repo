@@ -1,12 +1,13 @@
 # Changelog
 
-## Unreleased
+## 0.0.6 - 2026-12-30
 
 ### Changed
 
 - Upgrade the SDK and the DNA and run migrate_doc_structure.dart
 - Scaffold a TypeScript `test` script without lint: gg and CI lint on their own
 - Scaffold a TypeScript test script without lint
+- Use a placeholder name in a test
 
 ## 0.0.5 - 2026-10-31
 
